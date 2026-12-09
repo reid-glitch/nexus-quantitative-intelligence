@@ -1,0 +1,77 @@
+{
+  "retrieval_date": "2026-12-08",
+  "data_source": "HYBRID_YFINANCE_AND_SEC_EDGAR_XBRL",
+  "data_source_breakdown": {
+    "SEC_EDGAR_XBRL+YAHOO_CHART": 658,
+    "YAHOO_FINANCE_YFINANCE": 356
+  },
+  "candidates_fetched": 1450,
+  "eligible_companies": 1014,
+  "excluded_companies_total": 491,
+  "annual_statement_rows": 4980,
+  "exclusion_breakdown": {
+    "EXCLUDED_BANK": 103,
+    "INSUFFICIENT_ANNUAL_STATEMENT_HISTORY": 100,
+    "EXCLUDED_REIT": 66,
+    "EXCLUDED_INSURANCE": 61,
+    "INSUFFICIENT_DATA_MISSING_MARKET_CAP": 60,
+    "FINANCIAL_SERVICES_SECTOR_EXCLUDED": 41,
+    "BALANCE_SHEET_RECONCILIATION_REVIEW": 26,
+    "EXCLUDED_ETF_FUND_OR_SHELL": 16,
+    "EXCLUDED_FINANCIAL_INTERMEDIARY": 11,
+    "BALANCE_SHEET_RECONCILIATION_REVIEW; FINANCIAL_SERVICES_SECTOR_EXCLUDED": 3,
+    "CONFIRMED_REIT_EXCLUDED": 2,
+    "EXCLUDED_DUPLICATE_LISTING": 1,
+    "EXCLUDED_BRP_ACADEMIC_ASSIGNMENT": 1
+  },
+  "years_of_statements_distribution": {
+    "2": 2,
+    "3": 25,
+    "4": 34,
+    "5": 953
+  },
+  "reporting_currencies": {
+    "USD": 968,
+    "EUR": 13,
+    "CAD": 10,
+    "GBP": 5,
+    "CNY": 4,
+    "JPY": 4,
+    "TWD": 3,
+    "BRL": 3,
+    "KRW": 1,
+    "DKK": 1,
+    "MXN": 1,
+    "SEK": 1
+  },
+  "sector_distribution": {
+    "Industrials": 282,
+    "Technology": 203,
+    "Healthcare": 145,
+    "Consumer Cyclical": 127,
+    "Basic Materials": 65,
+    "Utilities": 57,
+    "Energy": 50,
+    "Consumer Defensive": 47,
+    "Communication Services": 31,
+    "Real Estate": 6,
+    "Unclassified": 1
+  },
+  "data_access_limitations": [
+    "Yahoo Finance (yfinance) rate-limited bulk quoteSummary requests (HTTP 429) after ~450 issuers; remaining issuers were collected directly from official SEC EDGAR XBRL 10-K/20-F filings paired with Yahoo Finance v8 historical price charts, with exact source provenance recorded per row.",
+    "Yahoo Finance (yfinance) typically provides 4 full annual fiscal years plus an often-empty 5th year column; SEC EDGAR XBRL provides up to 5 audited annual fiscal years where reported. Missing periods are preserved verbatim as NaN.",
+    "Analyst coverage counts are available for Yahoo Finance (yfinance) records and preserved as NaN for SEC EDGAR XBRL records (SEC filings do not contain Wall Street analyst counts).",
+    "Not all operating companies report separate R&D Expense or Inventory lines (e.g., service/software firms); absent disclosures are preserved verbatim as NaN rather than replaced with zero.",
+    "Historical 3Y and 5Y price returns are NaN for issuers with shorter public trading histories (recent IPOs or spin-offs).",
+    "Final conservative data review: latest balance-sheet reconciliation gaps above 10% trigger issuer exclusion; older flagged balance-sheet fields are withheld while flow figures and dates are retained. A gap can reflect noncontrolling interests or accounting classifications, not necessarily error. All Financial Services issuers and the identified REITs INVH/TRNO are excluded. See data/audit for source rows."
+  ],
+  "final_data_review": {
+    "original_universe": 1086,
+    "removed_unique_issuers": 72,
+    "latest_balance_sheet_review_flags": 29,
+    "financial_services_sector_excluded": 44,
+    "confirmed_reits_excluded": 2,
+    "historical_balance_sheets_withheld": 46,
+    "threshold": "absolute assets less liabilities and reported shareholders equity, divided by positive assets > 10%"
+  }
+}

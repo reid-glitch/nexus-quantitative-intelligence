@@ -1,0 +1,6 @@
+ticker,company_name,exchange,cik,stage,exclusion_reason,sector,industry
+DOOO,BRP Inc.,Nasdaq,1748797,PRE_FETCH,EXCLUDED_BRP_ACADEMIC_ASSIGNMENT,,
+SPY,SPDR S&P 500 ETF Trust,NYSE,884394,PRE_FETCH,EXCLUDED_ETF_FUND_OR_SHELL,,
+JPM,JPMorgan Chase & Co.,NYSE,19617,POST_FETCH,EXCLUDED_BANK,Financial Services,Banks - Diversified
+O,Realty Income Corporation,NYSE,726728,POST_FETCH,EXCLUDED_REIT,Real Estate,REIT - Retail
+TRV,"The Travelers Companies, Inc.",NYSE,86312,POST_FETCH,EXCLUDED_INSURANCE,Financial Services,Insurance - Property & Casualty

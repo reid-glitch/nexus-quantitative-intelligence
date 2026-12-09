@@ -1,0 +1,39 @@
+{
+  "retrieval_date": "2026-12-08",
+  "data_source": "YAHOO_FINANCE_YFINANCE",
+  "candidates_fetched": 23,
+  "eligible_companies": 20,
+  "excluded_companies_total": 5,
+  "annual_statement_rows": 99,
+  "exclusion_breakdown": {
+    "EXCLUDED_BRP_ACADEMIC_ASSIGNMENT": 1,
+    "EXCLUDED_ETF_FUND_OR_SHELL": 1,
+    "EXCLUDED_BANK": 1,
+    "EXCLUDED_REIT": 1,
+    "EXCLUDED_INSURANCE": 1
+  },
+  "years_of_statements_distribution": {
+    "4": 1,
+    "5": 19
+  },
+  "reporting_currencies": {
+    "USD": 20
+  },
+  "sector_distribution": {
+    "Technology": 5,
+    "Communication Services": 3,
+    "Industrials": 3,
+    "Consumer Defensive": 3,
+    "Consumer Cyclical": 2,
+    "Healthcare": 2,
+    "Energy": 1,
+    "Utilities": 1
+  },
+  "data_access_limitations": [
+    "Yahoo Finance (yfinance) typically provides 4 to 5 annual fiscal years per US-listed issuer; 5th year (FY-4) is frequently unavailable and preserved verbatim as NaN.",
+    "Not all operating companies report separate R&D Expense or Inventory lines (e.g., service/software firms); absent disclosures are preserved as NaN rather than replaced with zero.",
+    "Analyst coverage counts and Enterprise Value are unavailable for some smaller-cap issuers on Yahoo Finance and are preserved as NaN.",
+    "Historical 3Y and 5Y price returns are NaN for issuers with shorter public trading histories (recent IPOs or spin-offs).",
+    "All financial statements are collected at the annual fiscal reporting granularity available via Yahoo Finance and reflect the issuer's reported financial currency."
+  ]
+}

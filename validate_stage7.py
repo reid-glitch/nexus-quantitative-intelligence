@@ -1,0 +1,5 @@
+import pandas as pd,numpy as np,runpy
+calc=runpy.run_path('nexus/engines/live.py')['calculate']; bp=runpy.run_path('nexus/engines/breakpoints.py')['boundaries']; u=pd.read_csv('universe.csv'); h=pd.read_csv('data/real/financial_statements_annual.csv'); d=calc(u,h); assert len(d)==len(u) and d.ticker.is_unique
+for side,cols in [('BUY',['Economic Value','Business Quality','Fundamental Improvement']),('SELL',['Earnings Illusion','Financial Pressure','Cash Disconnection'])]:
+ expected=d[cols].mul([.45,.35,.2]).sum(axis=1,min_count=3); assert np.allclose(expected,d[side+' score'],equal_nan=True); assert d[side+' score'].dropna().between(0,100).all()
+r=d.set_index('ticker').loc['MU']; p=bp(r,55,57,54)[-1]; print(p); print(d[['BUY score','SELL score']].count()); print(d[['BUY score','SELL score']].notna().all(axis=1).sum()); print(h[h.ticker=='MU'].sort_values('fiscal_period_end').tail(1)[['gross_profit_m','total_assets_m','net_income_m','operating_cash_flow_m']]); print(r[['GPA','STA']]); assert not u.ticker.isin(['DOO','DOO.TO','DOOO']).any()

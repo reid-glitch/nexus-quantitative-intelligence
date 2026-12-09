@@ -1,0 +1,53 @@
+"""Data layer for NEXUS — real financial data infrastructure and isolated hypothetical tests."""
+
+from nexus.data.loader import (
+    FilterState,
+    UniverseIntegritySummary,
+    apply_filters,
+    compute_completeness_matrix,
+    compute_row_completeness,
+    is_real_universe_df,
+    load_annual_statements,
+    load_coverage_report,
+    load_coverage_summary,
+    load_excluded_companies,
+    load_hypothetical_universe,
+    load_universe,
+    summarize_universe_integrity,
+)
+from nexus.data.schema import (
+    CORE_IDENTITY_COLUMNS,
+    DEMO_PLACEHOLDER_COLUMNS,
+    FINANCIAL_STATEMENT_COLUMNS,
+    HISTORICAL_SERIES_COLUMNS,
+    HYPOTHETICAL_DATA_SOURCE,
+    REAL_DATA_SOURCE,
+    REAL_DATA_SOURCES,
+    REAL_METADATA_COLUMNS,
+    REQUIRED_COLUMNS,
+)
+
+__all__ = [
+    "CORE_IDENTITY_COLUMNS",
+    "DEMO_PLACEHOLDER_COLUMNS",
+    "FINANCIAL_STATEMENT_COLUMNS",
+    "HISTORICAL_SERIES_COLUMNS",
+    "HYPOTHETICAL_DATA_SOURCE",
+    "REAL_DATA_SOURCE",
+    "REAL_DATA_SOURCES",
+    "REAL_METADATA_COLUMNS",
+    "REQUIRED_COLUMNS",
+    "FilterState",
+    "UniverseIntegritySummary",
+    "apply_filters",
+    "compute_completeness_matrix",
+    "compute_row_completeness",
+    "is_real_universe_df",
+    "load_annual_statements",
+    "load_coverage_report",
+    "load_coverage_summary",
+    "load_excluded_companies",
+    "load_hypothetical_universe",
+    "load_universe",
+    "summarize_universe_integrity",
+]

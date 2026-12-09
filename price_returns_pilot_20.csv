@@ -1,0 +1,21 @@
+ticker,company_name,sector,industry,market_cap_m,share_price,price_currency,price_as_of_date,return_1m_pct,return_3m_pct,return_6m_pct,return_1y_pct,return_3y_pct,return_5y_pct,retrieval_date,data_source
+AAPL,Apple Inc.,Technology,Consumer Electronics,5145118.6381,354.05,USD,2026-12-08,3.49,12.05,17.6,27.85,83.25,106.52,2026-12-08,YAHOO_FINANCE_YFINANCE
+MSFT,Microsoft Corporation,Technology,Software - Infrastructure,3541403.6972,476.88,USD,2026-12-08,-9.95,-3.27,16.26,-2.07,30.4,49.14,2026-12-08,YAHOO_FINANCE_YFINANCE
+NVDA,NVIDIA Corporation,Technology,Semiconductors,3135729.3036,129.86,USD,2026-12-08,-30.31,-42.31,-37.59,-29.74,174.59,344.3,2026-12-08,YAHOO_FINANCE_YFINANCE
+AMZN,"Amazon.com, Inc.",Consumer Cyclical,Internet Retail,2805252.2271,259.43,USD,2026-12-08,0.05,0.96,5.79,14.34,75.98,51.68,2026-12-08,YAHOO_FINANCE_YFINANCE
+GOOGL,Alphabet Inc.,Communication Services,Internet Content & Information,3498257.4162,284.55,USD,2026-12-08,-0.0,-15.84,-21.57,-9.05,112.96,96.35,2026-12-08,YAHOO_FINANCE_YFINANCE
+META,"Meta Platforms, Inc.",Communication Services,Internet Content & Information,1688703.9918,660.62,USD,2026-12-08,8.27,7.77,13.04,-0.59,100.43,101.83,2026-12-08,YAHOO_FINANCE_YFINANCE
+CAT,Caterpillar Inc.,Industrials,Farm & Heavy Construction Machinery,257808.5642,563.4,USD,2026-12-08,0.85,-31.34,-38.21,-4.75,125.83,202.78,2026-12-08,YAHOO_FINANCE_YFINANCE
+JNJ,Johnson & Johnson,Healthcare,Drug Manufacturers - General,644773.9699,267.84,USD,2026-12-08,-2.55,0.02,16.52,35.65,88.32,83.11,2026-12-08,YAHOO_FINANCE_YFINANCE
+PG,The Procter & Gamble Company,Consumer Defensive,Household & Personal Products,410433.0281,177.08,USD,2026-12-08,7.06,22.44,23.76,31.72,32.06,26.44,2026-12-08,YAHOO_FINANCE_YFINANCE
+XOM,ExxonMobil Holdings Corporation,Energy,Oil & Gas Integrated,663852.6792,162.74,USD,2026-12-08,-1.27,1.93,8.62,44.04,79.9,215.71,2026-12-08,YAHOO_FINANCE_YFINANCE
+WMT,Walmart Inc.,Consumer Defensive,Discount Stores,1000181.9238,126.31,USD,2026-12-08,0.63,19.1,5.66,12.16,158.26,187.39,2026-12-08,YAHOO_FINANCE_YFINANCE
+VZ,Verizon Communications Inc.,Communication Services,Telecom Services,203209.6543,49.03,USD,2026-12-08,7.31,-1.23,11.44,26.62,55.86,27.91,2026-12-08,YAHOO_FINANCE_YFINANCE
+NEE,"NextEra Energy, Inc.",Utilities,Utilities - Regulated Electric,179088.9656,85.39,USD,2026-12-08,-1.07,2.61,3.16,9.12,56.24,7.88,2026-12-08,YAHOO_FINANCE_YFINANCE
+ABBV,AbbVie Inc.,Healthcare,Drug Manufacturers - General,514217.2467,290.91,USD,2026-12-08,-0.14,17.65,32.15,34.28,115.32,163.11,2026-12-08,YAHOO_FINANCE_YFINANCE
+CRM,"Salesforce, Inc.",Technology,Software - Application,145970.4791,183.38,USD,2026-12-08,-14.17,-26.26,0.89,-28.74,-25.49,-26.08,2026-12-08,YAHOO_FINANCE_YFINANCE
+COST,Costco Wholesale Corporation,Consumer Defensive,Discount Stores,481176.4204,1085.86,USD,2026-12-08,5.96,22.83,14.88,26.53,90.12,114.28,2026-12-08,YAHOO_FINANCE_YFINANCE
+HD,"The Home Depot, Inc.",Consumer Cyclical,Home Improvement Retail,347681.6527,348.43,USD,2026-12-08,2.11,11.8,14.08,2.41,15.25,0.21,2026-12-08,YAHOO_FINANCE_YFINANCE
+AVGO,Broadcom Inc.,Technology,Semiconductors,1489563.5497,312.04,USD,2026-12-08,6.25,-15.18,-21.05,-21.63,241.35,416.97,2026-12-08,YAHOO_FINANCE_YFINANCE
+MMM,3M Company,Industrials,Conglomerates,98948.5466,191.49,USD,2026-12-08,3.86,14.79,25.54,18.94,137.85,57.43,2026-12-08,YAHOO_FINANCE_YFINANCE
+UPS,"United Parcel Service, Inc.",Industrials,Integrated Freight & Logistics,97535.8198,114.55,USD,2026-12-08,7.34,15.69,9.66,27.44,-12.72,-29.7,2026-12-08,YAHOO_FINANCE_YFINANCE
